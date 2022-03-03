@@ -62,3 +62,4 @@ buck-out/
 # dev env files
 .env.dev.staging
 .env.dev.production
+config.bat

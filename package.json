@@ -5,7 +5,7 @@
   "scripts": {
     "android": "ENVFILE=.env.staging react-native run-android",
     "ios": "ENVFILE=.env.staging react-native run-ios",
-    "start": "react-native start",
+    "start": "node init && react-native start",
     "clean:android": "cd android && ./gradlew cleanBuildCache && ./gradlew clean && cd ..",
     "setup:ios": "cd ios && pod install && cd ..",
     "clean:ios": "rm -rf ios/Pods && rm -rf ios/Podfile.lock",
